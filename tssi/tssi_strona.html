@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Słodki Domek</title>
+    <style>
+        body { font-family: 'Comic Sans MS', cursive, sans-serif; background-color: #c8e6c9; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; border: 3px solid #ffa726; border-radius: 20px; padding: 25px; background: #e8f5e9; box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+        header { text-align: center; margin-bottom: 25px; }
+        .logo-img { display: block; margin: 0 auto 10px auto; }
+        .logo { color: #0288d1; font-size: 45px; border-bottom: 3px dashed #0288d1; display: inline-block; font-weight: bold; padding-bottom: 5px; text-transform: uppercase; }
+        .subtitle { color: #555; font-size: 18px; margin: 5px 0 0 0; }
+        .top-nav { display: flex; justify-content: space-around; margin-bottom: 25px; gap: 10px; }
+        .btn { border: 2px solid #ffa726; border-radius: 20px; padding: 8px 25px; background: #fff3e0; cursor: pointer; text-decoration: none; color: #e65100; font-weight: bold; transition: 0.2s; }
+        .btn:hover { background: #ffe0b2; transform: scale(1.05); }
+        .main-layout { display: flex; gap: 20px; }
+        .content { flex: 3; display: flex; flex-direction: column; gap: 15px; }
+        .sidebar { flex: 1; border: 2px solid #ffa726; border-radius: 12px; background: #f1f8e9; padding: 15px; text-align: center; }
+        .block { border: 2px solid #ffa726; border-radius: 12px; padding: 20px; position: relative; background: #f1f8e9; }
+        .slider { background: #fff0f5; height: 130px; display: flex; align-items: center; justify-content: space-between; border: 2px solid #e91e63; padding: 0 20px; }
+        .slider button { background: #ad1457; color: white; border: none; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; font-size: 18px; font-weight: bold; }
+        .slider-content { display: flex; align-items: center; gap: 15px; }
+        .promo { background: #fff3e0; text-align: center; border: 2px dashed #e65100; }
+        .promo h3 { margin: 0; color: #e65100; font-size: 22px; }
+        .cake-promo { display: flex; align-items: center; gap: 20px; background: #f1f8e9; }
+        .news-block { display: flex; gap: 20px; align-items: center; }
+        .sidebar ul { list-style: none; padding: 0; margin: 15px 0; text-align: left; }
+        .sidebar li { padding: 5px 10px; font-size: 16px; color: #333; }
+        .active-city { border: 2px dashed #f44336; border-radius: 5px; display: inline-block; padding: 2px 8px; font-weight: bold; background: #ffebee; }
+        .new-tag { color: #f44336; font-weight: bold; font-size: 14px; animation: blink 1s infinite; }
+        .map-box { background: #ce93d8; height: 80px; margin-top: 15px; border: 2px dashed #8e24aa; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; }
+        .team-section { margin-top: 15px; border-top: 2px dashed #ffa726; padding-top: 10px; }
+        .team-member { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 14px; text-align: left; color: #444; }
+        footer { border: 2px solid #ffa726; border-radius: 12px; margin-top: 25px; padding: 20px; display: flex; justify-content: space-between; font-size: 15px; background: #fff8e1; }
+        footer a { color: #0288d1; text-decoration: none; font-weight: bold; }
+        .author { text-align: center; margin-top: 15px; font-style: italic; color: #2e7d32; font-weight: bold; font-size: 16px; }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <svg class="logo-img" width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40" fill="#ffb74d" stroke="#fff" stroke-width="4"/>
+            <circle cx="50" cy="50" r="35" fill="#f48fb1"/>
+            <circle cx="50" cy="50" r="12" fill="#e8f5e9"/>
+            <rect x="35" y="30" width="8" height="4" rx="2" fill="#fff" transform="rotate(15 35 30)"/>
+            <rect x="55" y="25" width="8" height="4" rx="2" fill="#ffeb3b" transform="rotate(-20 55 25)"/>
+            <rect x="65" y="45" width="8" height="4" rx="2" fill="#4caf50" transform="rotate(45 65 45)"/>
+            <rect x="30" y="55" width="8" height="4" rx="2" fill="#2196f3" transform="rotate(-10 30 55)"/>
+            <rect x="45" y="70" width="8" height="4" rx="2" fill="#e91e63" transform="rotate(30 45 70)"/>
+        </svg>
+        <div class="logo">Słody Domek</div>
+        <p class="subtitle">zawsze i tylko</p>
+    </header>
+
+    <div class="top-nav">
+        <a href="sklep.html" class="btn">Sklep online</a>
+        <a href="koszyk.html" class="btn">Koszyk 🛒</a>
+        <a href="zaloguj.html" class="btn">Zaloguj się</a>
+    </div>
+
+    <div class="main-layout">
+        <div class="content">
+            <div class="block slider">
+                <button>&lt;</button> 
+                <div class="slider-content">
+                    <svg width="70" height="70" viewBox="0 0 100 100">
+                        <path d="M10,80 Q50,75 90,80 L90,95 Q50,98 10,95 Z" fill="#b0bec5"/>
+                        <rect x="15" y="45" width="70" height="35" rx="5" fill="#f48fb1"/>
+                        <rect x="25" y="15" width="50" height="30" rx="5" fill="#f8bbd0"/>
+                        <path d="M15,45 Q50,55 85,45" stroke="#fff" stroke-width="4" fill="none"/>
+                        <circle cx="50" cy="10" r="6" fill="#d32f2f"/>
+                    </svg>
+                    <div style="text-align: center;">
+                        <h2 style="margin: 0; color: #c2185b; font-size: 28px; letter-spacing: 2px;">TORTY</h2>
+                        <span style="color: #e91e63; font-size: 14px; text-decoration: underline; cursor: pointer;">Sprawdź ofertę</span>
+                    </div>
+                </div>
+                <button>&gt;</button>
+            </div>
+
+            <div class="block promo">
+                <h3>Urodziny naszej sieci: 15 lat!</h3>
+            </div>
+
+            <div class="block cake-promo">
+                <svg width="80" height="80" viewBox="0 0 100 100">
+                    <path d="M20,70 Q50,65 80,70 L80,90 Q50,95 20,90 Z" fill="#d7ccc8"/>
+                    <path d="M20,50 Q50,45 80,50 L80,70 Q50,65 20,70 Z" fill="#ffb74d"/>
+                    <path d="M20,50 Q50,55 80,50 L80,55 Q50,60 20,55 Z" fill="#e91e63"/>
+                    <path d="M15,48 Q50,40 85,48 L85,52 Q50,44 15,52 Z" fill="#fff"/>
+                    <circle cx="50" cy="35" r="8" fill="#d32f2f"/>
+                    <path d="M50,35 Q55,20 65,25" stroke="#2e7d32" stroke-width="3" fill="none"/>
+                </svg>
+                <div>
+                    <strong style="color: #37474f;">Z kodem promocyjnym:</strong>
+                    <h2 style="margin: 5px 0 0 0; color: #d32f2f; font-size: 32px;">-15%</h2>
+                </div>
+            </div>
+
+            <div class="block news-block">
+                <svg width="70" height="90" viewBox="0 0 80 100">
+                    <circle cx="30" cy="40" r="18" fill="#f44336"/>
+                    <path d="M30,58 L30,90" stroke="#555" stroke-width="2"/>
+                    <circle cx="50" cy="30" r="16" fill="#2196f3"/>
+                    <path d="M50,46 L50,90" stroke="#555" stroke-width="2"/>
+                    <circle cx="25" cy="25" r="14" fill="#4caf50"/>
+                    <path d="M25,39 L25,90" stroke="#555" stroke-width="2"/>
+                </svg>
+                <div>
+                    <strong style="font-size: 18px; color: #2e7d32;">Otwarcie nowego sklepu</strong><br>
+                    <p style="margin: 5px 0 0 0; color: #555;">W dniu 17 czerwca otworzyliśmy nowy sklep w Łodzi</p>
+                </div>
+            </div>
+        </div>
+
+        <aside class="sidebar">
+            <h3 style="margin-top: 0; color: #e65100;">Lokalizacje</h3>
+            <ul>
+                <li>Warszawa</li>
+                <li>Kraków</li>
+                <li>Białystok</li>
+                <li>Poznań</li>
+                <li>Częstochowa</li>
+                <li>
+                    <span class="active-city">Łódź</span> 
+                    <span class="new-tag">NEW!</span>
+                </li>
+            </ul>
+            <div class="map-box">
+                📍 Mapa dojazdu
+            </div>
+
+            <div class="team-section">
+                <h4 style="margin: 10px 0 5px 0; color: #2e7d32;">Nasz zespół:</h4>
+                <div class="team-member">🐻 <span>Miś Teddy (Szef)</span></div>
+                <div class="team-member">🐰 <span>Królik (Torty)</span></div>
+                <div class="team-member">🐱 <span>Kot (Kasjer)</span></div>
+            </div>
+        </aside>
+    </div>
+
+    <footer>
+        <div>
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2" style="vertical-align: middle; margin-bottom: 8px;">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg><br>
+            <a href="onas.html">Informacje o nas</a><br style="margin-bottom: 5px;">
+            <a href="faq.html">FAQ</a>
+        </div>
+        <div style="text-align: right;">
+            <strong style="color: #e65100;">Kontakt</strong><br style="margin-bottom: 5px;">
+            +48 123 456 789<br>
+            <span style="color: #555;">kontakt@slodki.domek</span>
+        </div>
+    </footer>
+    <div class="author">Autor strony: Sofia Khokhlova</div>
+</div>
+
+</body>
+</html>

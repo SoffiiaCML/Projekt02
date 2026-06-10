@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Słodki Domek - Sklep online</title>
+    <style>
+        body { font-family: 'Comic Sans MS', cursive, sans-serif; background-color: #c8e6c9; margin: 0; padding: 20px; }
+        .container { max-width: 800px; margin: auto; border: 3px solid #ffa726; border-radius: 20px; padding: 25px; background: #e8f5e9; box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+        header { text-align: center; margin-bottom: 25px; }
+        .logo-img { display: block; margin: 0 auto 10px auto; }
+        .logo { color: #0288d1; font-size: 45px; border-bottom: 3px dashed #0288d1; display: inline-block; font-weight: bold; padding-bottom: 5px; text-transform: uppercase; text-decoration: none; }
+        .subtitle { color: #555; font-size: 18px; margin: 5px 0 0 0; }
+        .top-nav { display: flex; justify-content: space-around; margin-bottom: 25px; gap: 10px; }
+        .btn { border: 2px solid #ffa726; border-radius: 20px; padding: 8px 25px; background: #fff3e0; cursor: pointer; text-decoration: none; color: #e65100; font-weight: bold; transition: 0.2s; }
+        .btn:hover { background: #ffe0b2; transform: scale(1.05); }
+        
+        .products-grid { display: flex; gap: 20px; flex-wrap: wrap; }
+        .product-block { flex: 1; min-width: 200px; border: 2px solid #ffa726; border-radius: 12px; padding: 20px; background: #f1f8e9; text-align: center; display: flex; flex-direction: column; justify-content: space-between; align-items: center; }
+        .product-img { width: 120px; height: 120px; border-radius: 12px; object-fit: cover; border: 2px solid #ffa726; margin-bottom: 10px; }
+        .product-title { font-size: 20px; color: #2e7d32; font-weight: bold; margin: 5px 0; }
+        .product-desc { color: #555; font-size: 14px; margin-bottom: 15px; }
+        .product-price { font-size: 24px; color: #d32f2f; font-weight: bold; margin-bottom: 15px; }
+        
+        footer { border: 2px solid #ffa726; border-radius: 12px; margin-top: 25px; padding: 20px; display: flex; justify-content: space-between; font-size: 15px; background: #fff8e1; }
+        footer a { color: #0288d1; text-decoration: none; font-weight: bold; }
+        .author { text-align: center; margin-top: 15px; font-style: italic; color: #2e7d32; font-weight: bold; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <svg class="logo-img" width="100" height="100" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="40" fill="#ffb74d" stroke="#fff" stroke-width="4"/>
+            <circle cx="50" cy="50" r="35" fill="#f48fb1"/>
+            <circle cx="50" cy="50" r="12" fill="#e8f5e9"/>
+            <rect x="35" y="30" width="8" height="4" rx="2" fill="#fff" transform="rotate(15 35 30)"/>
+            <rect x="55" y="25" width="8" height="4" rx="2" fill="#ffeb3b" transform="rotate(-20 55 25)"/>
+            <rect x="65" y="45" width="8" height="4" rx="2" fill="#4caf50" transform="rotate(45 65 45)"/>
+            <rect x="30" y="55" width="8" height="4" rx="2" fill="#2196f3" transform="rotate(-10 30 55)"/>
+            <rect x="45" y="70" width="8" height="4" rx="2" fill="#e91e63" transform="rotate(30 45 70)"/>
+        </svg>
+        <a href="../tssi/tssi_strona.html" class="logo">Słodki Domek</a>
+        <p class="subtitle">Nasza Słodka Oferta</p>
+    </header>
+
+    <div class="top-nav">
+        <a href="../tssi/tssi_strona.html" class="btn">Strona Główna</a>
+        <a href="sklep.html" class="btn" style="background: #ffe0b2;">Sklep online</a>
+        <a href="koszyk.html" class="btn">Koszyk 🛒</a>
+        <a href="zaloguj.html" class="btn">Zaloguj się</a>
+    </div>
+
+    <div class="products-grid">
+        <div class="product-block">
+            <img src="../tssi/tort.jpg.webp" class="product-img" alt="Tort">
+            <div class="product-title">Tort Czekoladowo-truskawkowy</div>
+            <div class="product-desc">Świeże owoce, puszysty biszkopt i delikatny krem śmietankowy.</div>
+            <div class="product-price">89.00 zł</div>
+            <a href="#" class="btn">Kup teraz</a>
+        </div>
+
+        <div class="product-block">
+            <img src="../tssi/babeczka.jpeg" class="product-img" alt="Babeczka">
+            <div class="product-title">Babeczka Premium</div>
+            <div class="product-desc">Waniliowa muffinka z bogatą warstwą kolorowego kremu.</div>
+            <div class="product-price">12.50 zł</div>
+            <a href="#" class="btn">Kup teraz</a>
+        </div>
+
+        <div class="product-block">
+            <img src="../tssi/donut.jpeg" class="product-img" alt="Donut">
+            <div class="product-title">Donut Królewski</div>
+            <div class="product-desc">Słodki pączek z dziurką, oblany pysznym różowym lukrem.</div>
+            <div class="product-price">6.00 zł</div>
+            <a href="#" class="btn">Kup teraz</a>
+        </div>
+    </div>
+
+    <footer>
+        <div>
+            <a href="onas.html">Informacje o nas</a><br style="margin-bottom: 5px;">
+            <a href="faq.html">FAQ</a>
+        </div>
+        <div style="text-align: right;">
+            <strong style="color: #e65100;">Kontakt</strong><br style="margin-bottom: 5px;">
+            +48 123 456 789<br>
+            <span style="color: #555;">kontakt@slodki.domek</span>
+        </div>
+    </footer>
+    <div class="author">Autor strony: Sofia Khokhlova</div>
+</div>
+
+</body>
+</html>
